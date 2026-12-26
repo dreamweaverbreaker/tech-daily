@@ -23,9 +23,25 @@
           <span class="search-icon">🔍</span>
           <input type="search" id="searchInput" placeholder="搜索资讯标题或摘要…" autocomplete="off">
         </div>
+        <button class="theme-toggle" id="themeToggle" title="切换深色 / 浅色模式">🌙</button>
       </div>
     </div>
   </header>
+
+  <!-- 头图横幅 -->
+  <section class="hero">
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+    <div class="container hero-inner">
+      <h1><span id="greet">你好</span>，今天想看点什么？</h1>
+      <p class="hero-sub">每天几分钟，掌握科技与 AI 的最新脉动</p>
+      <div class="hero-stats">
+        <span class="stat">📰 <b id="statCount">0</b> 条资讯</span>
+        <span class="stat">🗂️ <b id="statCats">0</b> 大分类</span>
+        <span class="stat">🕒 更新至 <b id="statDate">—</b></span>
+      </div>
+    </div>
+  </section>
 
   <!-- 分类筛选 -->
   <nav class="category-bar">
@@ -35,6 +51,15 @@
   </nav>
 
   <main class="container">
+
+    <!-- 每日一句 -->
+    <section class="quote-section">
+      <div class="quote-card reveal">
+        <span class="quote-mark">“</span>
+        <p class="quote-text" id="quoteText"></p>
+        <p class="quote-author" id="quoteAuthor"></p>
+      </div>
+    </section>
 
     <!-- 今日焦点 -->
     <section id="featuredSection" class="featured-section hidden">
