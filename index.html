@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>科技速递 · TechDaily</title>
+  <meta name="description" content="每日精选科技与 AI 资讯，简洁明亮的资讯阅读站。">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚡</text></svg>">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- 顶部导航 -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="#">
+        <span class="logo-icon">⚡</span>
+        <span class="logo-text">科技速递<small>TechDaily</small></span>
+      </a>
+      <div class="header-right">
+        <span class="today" id="today"></span>
+        <div class="search-box">
+          <span class="search-icon">🔍</span>
+          <input type="search" id="searchInput" placeholder="搜索资讯标题或摘要…" autocomplete="off">
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- 分类筛选 -->
+  <nav class="category-bar">
+    <div class="container category-inner" id="categoryBar">
+      <!-- 分类按钮由 JS 生成 -->
+    </div>
+  </nav>
+
+  <main class="container">
+
+    <!-- 今日焦点 -->
+    <section id="featuredSection" class="featured-section hidden">
+      <h2 class="section-title"><span class="dot"></span>今日焦点</h2>
+      <div id="featuredCard"></div>
+    </section>
+
+    <!-- 资讯列表 -->
+    <section class="news-section">
+      <h2 class="section-title"><span class="dot"></span>最新资讯 <span class="count" id="newsCount"></span></h2>
+      <div class="news-grid" id="newsGrid">
+        <!-- 资讯卡片由 JS 生成 -->
+      </div>
+      <div class="empty-state hidden" id="emptyState">
+        <p>😕 没有找到匹配的资讯</p>
+        <p class="empty-tip">试试其他关键词，或切换分类</p>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- 页脚 -->
+  <footer class="site-footer">
+    <div class="container">
+      <p>⚡ 科技速递 TechDaily — 每日精选科技与 AI 资讯</p>
+      <p class="footer-tip">想添加新资讯？编辑 <code>js/data.js</code> 文件即可，保存后刷新页面生效。</p>
+      <p class="footer-tip">免责声明：本站资讯为个人学习、交流目的整理，摘要均为原创改写，事实性内容不受版权保护；各条目版权归原作者及原发布媒体所有，原文链接归原媒体，如有不妥请联系我们删除。</p>
+    </div>
+  </footer>
+
+  <button class="back-top hidden" id="backTop" title="回到顶部">↑</button>
+
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
